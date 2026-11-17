@@ -1,0 +1,7 @@
+numpy
+awkward
+uproot
+h5py
+matplotlib
+scikit-learn
+notebook
