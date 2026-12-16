@@ -1,0 +1,46 @@
+{
+ "grid": "/pscratch/sd/x/xziyao/belle2_top_part_5_70_exact/optimizer_grid100_20261212a",
+ "families": {
+  "scratch k=3": {
+   "full": "scratch_lion_cosine_lr2e-04_f1_w5_k3",
+   "global off": "scratch_lion_cosine_lr2e-04_f1_w5_k3_global0_local1",
+   "local off": "scratch_lion_cosine_lr2e-04_f1_w5_k3_global1_local0",
+   "space only": "scratch_lion_cosine_lr2e-04_f1_w5_k3_xy_distance",
+   "space only, global off": "scratch_lion_cosine_lr2e-04_f1_w5_k3_xy_distance_global0_local1",
+   "space only, local off": "scratch_lion_cosine_lr2e-04_f1_w5_k3_xy_distance_global1_local0",
+   "no pairs": "scratch_lion_cosine_lr2e-04_f1_w5_k3_xy_distance_global0_local0"
+  },
+  "scratch k=5": {
+   "full": "scratch_lion_cosine_lr2e-04_f1_w5",
+   "global off": "scratch_lion_cosine_lr2e-04_f1_w5_global0_local1",
+   "local off": "scratch_lion_cosine_lr2e-04_f1_w5_global1_local0",
+   "space only": "scratch_lion_cosine_lr2e-04_f1_w5_xy_distance"
+  },
+  "fine-tune k=5": {
+   "full": "finetune_lion_cosine_lr2e-05_f2_w0",
+   "global off": "finetune_lion_cosine_lr2e-05_f2_w0_global0_local1",
+   "local off": "finetune_lion_cosine_lr2e-05_f2_w0_global1_local0",
+   "space only": "finetune_lion_cosine_lr2e-05_f2_w0_xy_distance"
+  },
+  "fine-tune k=16": {
+   "full": "finetune_lion_cosine_lr2e-05_f2_w0_k16",
+   "global off": "finetune_lion_cosine_lr2e-05_f2_w0_k16_global0_local1",
+   "local off": "finetune_lion_cosine_lr2e-05_f2_w0_k16_global1_local0",
+   "space only": "finetune_lion_cosine_lr2e-05_f2_w0_k16_xy_distance"
+  }
+ },
+ "noise": [
+  [
+   "retrain: 0 vs 5 warm-up epochs (scratch k=5, lr 2e-4)",
+   "scratch_lion_cosine_lr2e-04_f1_w0",
+   "scratch_lion_cosine_lr2e-04_f1_w5"
+  ],
+  [
+   "retrain: 0 vs 5 warm-up epochs (scratch k=5, lr 1e-4)",
+   "scratch_lion_cosine_lr1e-04_f1_w0",
+   "scratch_lion_cosine_lr1e-04_f1_w5"
+  ]
+ ],
+ "bootstrap": 300,
+ "note": "Single training seed per model. Thresholds at 90% pion efficiency per model on the full test set; bin gains use those global thresholds. Bootstrap over test files (kaons)."
+}

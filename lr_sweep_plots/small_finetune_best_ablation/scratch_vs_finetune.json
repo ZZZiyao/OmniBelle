@@ -1,0 +1,106 @@
+{
+  "test_events": 154715,
+  "top_likelihood_kaon_misid": 0.3391315535541975,
+  "selected_lr_baseline": "belle2_exact_a_small_finetune_k5_lr2e-5_factor2",
+  "rows": [
+    {
+      "setting": "K=1",
+      "K": 1,
+      "scratch_config": "belle2_exact_a_small_scratch_k1",
+      "finetune_config": "belle2_exact_a_small_finetune_best_k1",
+      "scratch_kaon_misid": 0.2090061112898038,
+      "finetune_kaon_misid": 0.22528144097780636,
+      "finetune_minus_scratch": 0.016275329688002577,
+      "scratch_auc": 0.9306812273515029,
+      "finetune_auc": 0.9255579746167634
+    },
+    {
+      "setting": "K=3",
+      "K": 3,
+      "scratch_config": "belle2_exact_a_small_scratch_k3",
+      "finetune_config": "belle2_exact_a_small_finetune_best_k3",
+      "scratch_kaon_misid": 0.22239948536506915,
+      "finetune_kaon_misid": 0.22640077195239627,
+      "finetune_minus_scratch": 0.004001286587327124,
+      "scratch_auc": 0.9267922082506779,
+      "finetune_auc": 0.9259183535091278
+    },
+    {
+      "setting": "K=5",
+      "K": 5,
+      "scratch_config": "belle2_exact_a_small_scratch_lr1e-4_epoch100",
+      "finetune_config": "belle2_exact_a_small_finetune_k5_lr2e-5_factor2",
+      "scratch_kaon_misid": 0.21740752653586362,
+      "finetune_kaon_misid": 0.22106143454486973,
+      "finetune_minus_scratch": 0.0036539080090061127,
+      "scratch_auc": 0.928070714843477,
+      "finetune_auc": 0.9271394033411582
+    },
+    {
+      "setting": "K=8",
+      "K": 8,
+      "scratch_config": "belle2_exact_a_small_scratch_k8",
+      "finetune_config": "belle2_exact_a_small_finetune_best_k8",
+      "scratch_kaon_misid": 0.21983917658411065,
+      "finetune_kaon_misid": 0.224728208427147,
+      "finetune_minus_scratch": 0.004889031843036351,
+      "scratch_auc": 0.9274391095057688,
+      "finetune_auc": 0.9260118554368153
+    },
+    {
+      "setting": "K=12",
+      "K": 12,
+      "scratch_config": "belle2_exact_a_small_scratch_k12",
+      "finetune_config": "belle2_exact_a_small_finetune_best_k12",
+      "scratch_kaon_misid": 0.22135734963010614,
+      "finetune_kaon_misid": 0.2213187520102927,
+      "finetune_minus_scratch": -3.859761981345189e-05,
+      "scratch_auc": 0.9272041147231822,
+      "finetune_auc": 0.9268013270783142
+    },
+    {
+      "setting": "K=16",
+      "K": 16,
+      "scratch_config": "belle2_exact_a_small_scratch_k16",
+      "finetune_config": "belle2_exact_a_small_finetune_best_k16",
+      "scratch_kaon_misid": 0.21847539401736893,
+      "finetune_kaon_misid": 0.22077838533290448,
+      "finetune_minus_scratch": 0.0023029913155355464,
+      "scratch_auc": 0.9283260175355386,
+      "finetune_auc": 0.9273056325461307
+    },
+    {
+      "setting": "K=24",
+      "K": 24,
+      "scratch_config": "belle2_exact_a_small_scratch_k24",
+      "finetune_config": "belle2_exact_a_small_finetune_best_k24",
+      "scratch_kaon_misid": 0.21989064007719525,
+      "finetune_kaon_misid": 0.22488259890640078,
+      "finetune_minus_scratch": 0.004991958829205528,
+      "scratch_auc": 0.9273863737969003,
+      "finetune_auc": 0.9265294361997698
+    },
+    {
+      "setting": "interaction off",
+      "K": "",
+      "scratch_config": "belle2_exact_a_small_scratch_int_off_k5",
+      "finetune_config": "belle2_exact_a_small_finetune_best_int_off_k5",
+      "scratch_kaon_misid": 0.23153425538758443,
+      "finetune_kaon_misid": 0.22247668060469605,
+      "finetune_minus_scratch": -0.009057574782888378,
+      "scratch_auc": 0.9236066238776253,
+      "finetune_auc": 0.9269131675127424
+    },
+    {
+      "setting": "local interaction off",
+      "K": "",
+      "scratch_config": "belle2_exact_a_small_scratch_local_int_off_k5",
+      "finetune_config": "belle2_exact_a_small_finetune_best_local_int_off_k5",
+      "scratch_kaon_misid": 0.21864265036989386,
+      "finetune_kaon_misid": 0.22667095529109038,
+      "finetune_minus_scratch": 0.008028304921196522,
+      "scratch_auc": 0.9279568287201585,
+      "finetune_auc": 0.9253877143610695
+    }
+  ]
+}

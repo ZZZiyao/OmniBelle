@@ -1,0 +1,22 @@
+.local_deps/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# AI-generated slides / HTML reports
+12.14 report/
+reports/supervisor_1215/
+*.pptx
+# large / regenerable outputs
+*.npz
+*.npy
+*.h5
+*.pt
+*.pth
+*.log
+lr_sweep_plots/**/*.png
+lr_sweep_plots/**/*.pdf
+lr_sweep_plots/*.png
+lr_sweep_plots/*.pdf
+reports/**/*.png
+reports/**/*.pdf
+reports/**/*.svg

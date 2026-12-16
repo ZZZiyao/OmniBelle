@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """TOP ntuples -> one HDF5 file. Dependencies: numpy, awkward, uproot, h5py.
 
-Edit HIT_FIELDS/GLOBAL_FIELDS to select and order inputs. Hits are restricted to
-0..60 ns, sorted by time, then truncated to --max-part. Pion=0, kaon=1.
+Edit HIT_FIELDS/GLOBAL_FIELDS to select and order inputs. By default hits are
+restricted to 0..60 ns; optional time and hit-count cuts can be supplied.
+Selected hits are sorted by time, then truncated to --max-part. Pion=0, kaon=1.
 Globals and the three pulse features use saved training mean/std.
 Likelihoods share pooled parameters; pulse features each have their own pair.
 Pulse width is clipped to [0, 4] before fitting/applying standardization.
@@ -13,10 +14,13 @@ Run training first: parameters are created in ./global_standardization.json
 (or loaded when already present), then reused automatically.
 --refit-global-stats explicitly replaces them; use only with training data.
 Example: python preprocess.py 'train/*.root' -o train.h5 --max-part 128
+For a file-number split, use --source-manifest and --split with the desired
+time, hit-count, and signed-PDG selection options.
 """
 import argparse
 import glob
 import json
+import re
 from pathlib import Path
 
 import awkward as ak
@@ -113,18 +117,34 @@ def batches(path, args):
         branches += GLOBALS[name][0]
     hit_names = list(dict.fromkeys(['dgtTime'] + HIT_FIELDS))
     with uproot.open(path) as root:
+        expected_pdg = None
+        if args.match_pdg_to_filename:
+            match = re.search(r'-(pion|kaon)-\d+\.root$', path.name)
+            if match is None:
+                raise ValueError(f'{path}: cannot determine species from ROOT filename')
+            expected_pdg = 211 if match.group(1) == 'pion' else 321
         offset = 0
         for a in root[args.tree].iterate(list(dict.fromkeys(branches)), step_size=args.chunk_size):
             rows = np.arange(offset, offset + len(a), dtype=np.int64)
             offset += len(a)
-            keep = np.isin(ak.to_numpy(abs(a.PDG)), [211, 321])
+            keep = (ak.to_numpy(a.PDG) == expected_pdg if expected_pdg is not None else
+                    np.isin(ak.to_numpy(abs(a.PDG)), [211, 321]))
             a, rows = a[keep], rows[keep]
             if not len(a):
                 continue
             counts = ak.num(a.dgtTime)
             if any(not ak.all(ak.num(a[k]) == counts) for k in hit_names):
                 raise ValueError(f'{path}: inconsistent hit-array lengths')
-            keep = np.isfinite(a.dgtTime) & (a.dgtTime >= 0) & (a.dgtTime <= 60)
+            keep = np.isfinite(a.dgtTime) & (a.dgtTime >= args.time_min) & (a.dgtTime <= args.time_max)
+            window_counts = ak.to_numpy(ak.sum(keep, axis=1))
+            event_keep = np.ones(len(a), dtype=bool)
+            if args.min_hits is not None:
+                event_keep &= window_counts >= args.min_hits
+            if args.max_hits is not None:
+                event_keep &= window_counts <= args.max_hits
+            a, rows, keep = a[event_keep], rows[event_keep], keep[event_keep]
+            if not len(a):
+                continue
             order = ak.argsort(a.dgtTime[keep], stable=True)
             if args.max_part is not None:
                 order = order[:, :args.max_part]
@@ -207,19 +227,25 @@ def scan(paths, args):
 
 def convert(paths, args, maximum, stats):
     with h5py.File(args.output, 'x') as f:
-        metadata = dict(point_features=HIT_FIELDS, transforms={k: HIT_DESCRIPTIONS[k] for k in HIT_FIELDS}, global_features=[
+        transforms = {k: HIT_DESCRIPTIONS[k] for k in HIT_FIELDS}
+        if 'dgtTime' in transforms:
+            transforms['dgtTime'] = f'select {args.time_min} <= time <= {args.time_max} ns, then time / 60'
+        metadata = dict(point_features=HIT_FIELDS, transforms=transforms, global_features=[
             'log_track_p' if k == 'track_p' and args.log_track_p else k for k in GLOBAL_FIELDS],
             global_standardization=stats, hit_standardization={k: stats['hit_parameters'][k] for k in HIT_FIELDS if k in STANDARD_HITS},
             global_parameter_keys=[parameter_key(k, args) for k in GLOBAL_FIELDS],
             class_labels={'pion': 0, 'kaon': 1}, source_files=[str(p) for p in paths])
         f.attrs.update({k: json.dumps(v) for k, v in metadata.items()})
         f.attrs.update(global_standardization_file=str(args.global_stats.resolve()), max_hits=maximum,
-                       log_track_p=args.log_track_p, time_window_ns=[0., 60.], shuffled=False,
+                       log_track_p=args.log_track_p, time_window_ns=[args.time_min, args.time_max], shuffled=False,
+                       hit_count_window=[args.min_hits if args.min_hits is not None else -1,
+                                         args.max_hits if args.max_hits is not None else -1],
                        max_part=args.max_part if args.max_part is not None else -1,
                        pid_idx=HIT_FIELDS.index('dgtModuleID') if 'dgtModuleID' in HIT_FIELDS else -1,
                        llk_global_indices=[GLOBAL_FIELDS.index(k) if k in GLOBAL_FIELDS else -1 for k in LLK_FIELDS],
-                       truth_selection='abs(PDG) in [211, 321]',
-                       n_hits_definition='number of retained hits after time window and max-part truncation')
+                       truth_selection=('signed PDG matches pion/kaon ROOT filename' if args.match_pdg_to_filename
+                                        else 'abs(PDG) in [211, 321]'),
+                       n_hits_definition='event cut uses hit count after time window, before max-part truncation')
         if 'dgtModuleID' in HIT_FIELDS:
             f.attrs['module_embedding_num_embeddings'] = 17
         for file_index, path in enumerate(paths):
@@ -299,11 +325,21 @@ def plot_features(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('inputs', nargs='+', help='ROOT paths, directories or quoted globs')
+    parser.add_argument('inputs', nargs='*', help='ROOT paths, directories or quoted globs')
     parser.add_argument('-o', '--output', type=Path, required=True)
     parser.add_argument('--tree', default='topML')
     parser.add_argument('--chunk-size', type=int, default=1000)
     parser.add_argument('--max-part', type=int, help='Keep earliest N hits and pad to N')
+    parser.add_argument('--time-min', type=float, default=0.)
+    parser.add_argument('--time-max', type=float, default=60.)
+    parser.add_argument('--min-hits', type=int, help='Minimum hits after the time window, before truncation')
+    parser.add_argument('--max-hits', type=int, help='Maximum hits after the time window, before truncation')
+    parser.add_argument('--match-pdg-to-filename', action='store_true',
+                        help='Keep only signed PDG=211 for pion files or 321 for kaon files')
+    parser.add_argument('--source-manifest', type=Path,
+                        help='file_manifest.json from preprocess_top_part_exact.py')
+    parser.add_argument('--split', choices=('train', 'val', 'test'),
+                        help='Select a file-number split from --source-manifest')
     parser.add_argument('--global-stats', type=Path, default=Path('global_standardization.json'))
     parser.add_argument('--refit-global-stats', action='store_true')
     parser.add_argument('--log-track-p', action='store_true')
@@ -311,19 +347,39 @@ def main():
     args = parser.parse_args()
     if args.chunk_size < 1 or (args.max_part is not None and args.max_part < 1):
         parser.error('chunk-size and max-part must be positive')
+    if not np.isfinite([args.time_min, args.time_max]).all() or args.time_min > args.time_max:
+        parser.error('time-min and time-max must be finite and ordered')
+    if ((args.min_hits is not None and args.min_hits < 0) or
+            (args.max_hits is not None and args.max_hits < 0) or
+            (args.min_hits is not None and args.max_hits is not None and args.min_hits > args.max_hits)):
+        parser.error('min-hits and max-hits must be nonnegative and ordered')
+    if bool(args.source_manifest) != bool(args.split):
+        parser.error('--source-manifest and --split must be supplied together')
+    if args.source_manifest and args.inputs:
+        parser.error('Use either --source-manifest or positional ROOT inputs')
     if not HIT_FIELDS:
         parser.error('Select at least one HIT_FIELDS entry')
     for fields, definitions in [(HIT_FIELDS, HITS), (GLOBAL_FIELDS, GLOBALS)]:
         if len(set(fields)) != len(fields) or set(fields) - set(definitions):
             parser.error(f'Duplicate or unsupported features: {fields}; supported: {list(definitions)}')
-    paths = []
-    for pattern in args.inputs:
-        matches = sorted(glob.glob(pattern))
-        if not matches:
-            parser.error(f'No input matches {pattern}')
-        for match in map(Path, matches):
-            paths.extend(sorted(match.glob('*.root')) if match.is_dir() else [match])
-    paths = list(dict.fromkeys(p.resolve() for p in paths))
+    if args.source_manifest:
+        records = json.loads(args.source_manifest.read_text())
+        selected = [r for r in records if r['split'] == args.split]
+        expected = 160 if args.split == 'train' else 20
+        if len(selected) != expected:
+            parser.error(f'{args.split}: expected {expected} ROOT files in manifest, found {len(selected)}')
+        paths = [Path(r['path']).resolve() for r in selected]
+        if len(set(paths)) != len(paths):
+            parser.error('Duplicate ROOT path in source manifest')
+    else:
+        paths = []
+        for pattern in args.inputs:
+            matches = sorted(glob.glob(pattern))
+            if not matches:
+                parser.error(f'No input matches {pattern}')
+            for match in map(Path, matches):
+                paths.extend(sorted(match.glob('*.root')) if match.is_dir() else [match])
+        paths = list(dict.fromkeys(p.resolve() for p in paths))
     if not paths or args.output.exists():
         parser.error('No ROOT inputs, or output already exists')
     args.output.parent.mkdir(parents=True, exist_ok=True)

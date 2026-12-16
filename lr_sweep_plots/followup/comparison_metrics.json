@@ -1,0 +1,52 @@
+{
+  "TOP": {
+    "kaon_misid_at_90pct_pion_efficiency": 0.3391315535541975,
+    "kaon_rejection_at_90pct_pion_efficiency": 0.6608684464458026,
+    "pion_misid_at_90pct_kaon_efficiency": 0.3865242239251851,
+    "pion_rejection_at_90pct_kaon_efficiency": 2.587159971100694,
+    "auc_pion_positive": 0.8684002371137497,
+    "empirical_pion_efficiency": 0.9,
+    "empirical_kaon_misid": 0.3391315535541975,
+    "unique_pion_scores": 144590
+  },
+  "belle2_exact_a_lite_scratch_lr1e-4": {
+    "kaon_misid_at_90pct_pion_efficiency": 0.22179478932132518,
+    "kaon_rejection_at_90pct_pion_efficiency": 0.7782052106786748,
+    "pion_misid_at_90pct_kaon_efficiency": 0.21921028705026627,
+    "pion_rejection_at_90pct_kaon_efficiency": 4.561829709071517,
+    "auc_pion_positive": 0.9265637217717723,
+    "empirical_pion_efficiency": 0.9,
+    "empirical_kaon_misid": 0.22179478932132518,
+    "unique_pion_scores": 153067
+  },
+  "belle2_exact_a_lite_finetune_lr5e-5_factor6": {
+    "kaon_misid_at_90pct_pion_efficiency": 0.22471534255387585,
+    "kaon_rejection_at_90pct_pion_efficiency": 0.7752846574461242,
+    "pion_misid_at_90pct_kaon_efficiency": 0.21973632939342772,
+    "pion_rejection_at_90pct_kaon_efficiency": 4.550908822225506,
+    "auc_pion_positive": 0.9262905361174634,
+    "empirical_pion_efficiency": 0.9,
+    "empirical_kaon_misid": 0.22471534255387585,
+    "unique_pion_scores": 152995
+  },
+  "belle2_exact_a_small_scratch_lr1e-4_epoch100": {
+    "kaon_misid_at_90pct_pion_efficiency": 0.21740752653586362,
+    "kaon_rejection_at_90pct_pion_efficiency": 0.7825924734641364,
+    "pion_misid_at_90pct_kaon_efficiency": 0.21371606702169113,
+    "pion_rejection_at_90pct_kaon_efficiency": 4.679105384708885,
+    "auc_pion_positive": 0.928070714843477,
+    "empirical_pion_efficiency": 0.9,
+    "empirical_kaon_misid": 0.21740752653586362,
+    "unique_pion_scores": 152953
+  },
+  "belle2_exact_a_lite_finetune_lr6e-5_factor5_epoch100": {
+    "kaon_misid_at_90pct_pion_efficiency": 0.23571566420070764,
+    "kaon_rejection_at_90pct_pion_efficiency": 0.7642843357992923,
+    "pion_misid_at_90pct_kaon_efficiency": 0.23173139368749188,
+    "pion_rejection_at_90pct_kaon_efficiency": 4.3153410683257665,
+    "auc_pion_positive": 0.9224203217629741,
+    "empirical_pion_efficiency": 0.9,
+    "empirical_kaon_misid": 0.23571566420070764,
+    "unique_pion_scores": 152742
+  }
+}

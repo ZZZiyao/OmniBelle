@@ -1,0 +1,28 @@
+{
+  "test_events": 154715,
+  "top_likelihood_kaon_misid": 0.3391315535541975,
+  "rows": [
+    {
+      "method": "scratch",
+      "K": 1,
+      "baseline_config": "belle2_exact_a_small_scratch_k1",
+      "local_off_config": "belle2_exact_a_small_scratch_best_local_int_off_k1",
+      "baseline_kaon_misid": 0.2090061112898038,
+      "local_off_kaon_misid": 0.2195303956256031,
+      "local_off_minus_baseline": 0.0105242843357993,
+      "baseline_auc": 0.9306812273515029,
+      "local_off_auc": 0.9274571264074556
+    },
+    {
+      "method": "finetune",
+      "K": 16,
+      "baseline_config": "belle2_exact_a_small_finetune_best_k16",
+      "local_off_config": "belle2_exact_a_small_finetune_best_local_int_off_k16",
+      "baseline_kaon_misid": 0.22077838533290448,
+      "local_off_kaon_misid": 0.2456738501125764,
+      "local_off_minus_baseline": 0.024895464779671916,
+      "baseline_auc": 0.9273056325461307,
+      "local_off_auc": 0.9190623837351566
+    }
+  ]
+}

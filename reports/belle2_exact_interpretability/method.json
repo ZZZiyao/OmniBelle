@@ -1,0 +1,24 @@
+{
+  "test_file": "/pscratch/sd/x/xziyao/belle2_top_part_5_70_exact/omnibelle_preprocessed/test/test.h5",
+  "test_events": 154715,
+  "prediction_models": [
+    "belle2_exact_a_small_scratch_k1",
+    "belle2_exact_a_small_scratch_lr1e-4_epoch100",
+    "belle2_exact_a_small_scratch_k16",
+    "belle2_exact_a_small_finetune_best_k1",
+    "belle2_exact_a_small_finetune_k5_lr2e-5_factor2",
+    "belle2_exact_a_small_finetune_best_k16",
+    "belle2_exact_a_small_scratch_int_off_k5",
+    "belle2_exact_a_small_finetune_best_int_off_k5",
+    "belle2_exact_a_small_scratch_local_int_off_k5",
+    "belle2_exact_a_small_finetune_best_local_int_off_k5",
+    "belle2_exact_a_small_scratch_best_local_int_off_k1",
+    "belle2_exact_a_small_finetune_best_local_int_off_k16"
+  ],
+  "knn_sample_per_species": 10000,
+  "seed": 42,
+  "bootstrap_resamples": 1000,
+  "threshold_note": "Each model threshold is set from all test pions to approximate 90% pion efficiency, then held fixed for subgroups.",
+  "knn_metric": "Euclidean in row/8, col/16, time_ns/60; excludes self and padded hits.",
+  "interpretation": "Descriptive, single-seed, test-set analysis; not a causal estimate of training effects."
+}

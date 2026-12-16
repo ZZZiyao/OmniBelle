@@ -1,0 +1,20 @@
+{
+  "belle2_exact_a_lite_finetune_lr6e-5_factor5_epoch100": {
+    "argmax_accuracy": 0.842277736483211,
+    "pion_called_kaon_at_0p5": 0.1624496687881543,
+    "kaon_called_pion_at_0p5": 0.1530395625603088,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 152742,
+    "kaon_misid_at_90pct_pion_efficiency": 0.23571566420070764,
+    "auc_pion_positive": 0.9224203217629741
+  },
+  "belle2_exact_a_small_scratch_lr1e-4_epoch100": {
+    "argmax_accuracy": 0.8503118637494749,
+    "pion_called_kaon_at_0p5": 0.15277308741394988,
+    "kaon_called_pion_at_0p5": 0.14663235767127694,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 152953,
+    "kaon_misid_at_90pct_pion_efficiency": 0.21740752653586362,
+    "auc_pion_positive": 0.928070714843477
+  }
+}

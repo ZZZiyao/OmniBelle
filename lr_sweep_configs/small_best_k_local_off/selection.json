@@ -1,0 +1,18 @@
+[
+  {
+    "method": "scratch",
+    "K": 1,
+    "baseline_tag": "belle2_exact_a_small_scratch_k1",
+    "tag": "belle2_exact_a_small_scratch_best_local_int_off_k1",
+    "run": true,
+    "prediction_root": "/pscratch/sd/x/xziyao/belle2_top_part_5_70_exact/small_best_k_local_off_evaluation"
+  },
+  {
+    "method": "finetune",
+    "K": 16,
+    "baseline_tag": "belle2_exact_a_small_finetune_best_k16",
+    "tag": "belle2_exact_a_small_finetune_best_local_int_off_k16",
+    "run": true,
+    "prediction_root": "/pscratch/sd/x/xziyao/belle2_top_part_5_70_exact/small_best_k_local_off_evaluation"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "baseline_tag": "belle2_exact_a_small_finetune_k5_lr2e-5_factor2",
+  "test_kaon_misid_at_90pct_pion_efficiency": 0.22106143454486973,
+  "base_lr": 2e-05,
+  "factor": 2.0,
+  "source_config": "/global/u1/x/xziyao/OmniBelle/lr_sweep_configs/small_finetune_lr_sweep/belle2_exact_a_small_finetune_k5_lr2e-5_factor2.yaml"
+}

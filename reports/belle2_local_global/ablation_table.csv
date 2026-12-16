@@ -1,0 +1,22 @@
+family,variant,tag,kaon_misid_percent
+scratch k=3,full,scratch_lion_cosine_lr2e-04_f1_w5_k3,21.64940495336121
+scratch k=3,global off,scratch_lion_cosine_lr2e-04_f1_w5_k3_global0_local1,23.95754261820521
+scratch k=3,local off,scratch_lion_cosine_lr2e-04_f1_w5_k3_global1_local0,23.127693792216146
+scratch k=3,space only,scratch_lion_cosine_lr2e-04_f1_w5_k3_xy_distance,24.472177549051143
+scratch k=3,"space only, global off",scratch_lion_cosine_lr2e-04_f1_w5_k3_xy_distance_global0_local1,23.473785783210037
+scratch k=3,"space only, local off",scratch_lion_cosine_lr2e-04_f1_w5_k3_xy_distance_global1_local0,23.289803795432615
+scratch k=3,no pairs,scratch_lion_cosine_lr2e-04_f1_w5_k3_xy_distance_global0_local0,28.445159215181732
+scratch k=5,full,scratch_lion_cosine_lr2e-04_f1_w5,22.014795754261822
+scratch k=5,global off,scratch_lion_cosine_lr2e-04_f1_w5_global0_local1,23.53296880025732
+scratch k=5,local off,scratch_lion_cosine_lr2e-04_f1_w5_global1_local0,22.66323576712769
+scratch k=5,space only,scratch_lion_cosine_lr2e-04_f1_w5_xy_distance,23.790286265680283
+fine-tune k=5,full,finetune_lion_cosine_lr2e-05_f2_w0,22.106143454486972
+fine-tune k=5,global off,finetune_lion_cosine_lr2e-05_f2_w0_global0_local1,22.24895464779672
+fine-tune k=5,local off,finetune_lion_cosine_lr2e-05_f2_w0_global1_local0,22.667095529109037
+fine-tune k=5,space only,finetune_lion_cosine_lr2e-05_f2_w0_xy_distance,22.640077195239627
+fine-tune k=16,full,finetune_lion_cosine_lr2e-05_f2_w0_k16,22.077838533290446
+fine-tune k=16,global off,finetune_lion_cosine_lr2e-05_f2_w0_k16_global0_local1,21.810228369250563
+fine-tune k=16,local off,finetune_lion_cosine_lr2e-05_f2_w0_k16_global1_local0,24.568671598584753
+fine-tune k=16,space only,finetune_lion_cosine_lr2e-05_f2_w0_k16_xy_distance,23.36056609842393
+noise reference,"retrain: 0 vs 5 warm-up epochs (scratch k=5, lr 2e-4)",scratch_lion_cosine_lr2e-04_f1_w0 | scratch_lion_cosine_lr2e-04_f1_w5,0.22643936957220845
+noise reference,"retrain: 0 vs 5 warm-up epochs (scratch k=5, lr 1e-4)",scratch_lion_cosine_lr1e-04_f1_w0 | scratch_lion_cosine_lr1e-04_f1_w5,0.5712447732389805

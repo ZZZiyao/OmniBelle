@@ -1,0 +1,16 @@
+{
+  "test_file": "/pscratch/sd/x/xziyao/belle2_top_part_5_70_exact/omnibelle_preprocessed/test/test.h5",
+  "test_events": 154715,
+  "model_count": 73,
+  "part_roc_points": "/global/u1/x/xziyao/OmniBelle/roc_points.csv",
+  "part_roc_summary": "/global/u1/x/xziyao/OmniBelle/roc_summary.csv",
+  "top_likelihood_misid": 0.3391315535541975,
+  "top_likelihood_accuracy_at_log_likelihood_zero": 0.7977183854183498,
+  "parT_event_order_verified": false,
+  "notes": [
+    "TOP likelihood ROC is recomputed from test.h5 llk columns.",
+    "TOP likelihood was not a model training feature.",
+    "ParT ROC CSV declares the same event count, but per-event scores were unavailable for row alignment or accuracy.",
+    "Each model evaluation is identified by stage plus config; identically named 60/100 epoch checkpoints are distinct."
+  ]
+}

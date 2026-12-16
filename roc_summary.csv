@@ -1,0 +1,6 @@
+curve,n_test_events,k_misid_at_pi_eff_0.90_percent,auc
+ParT_619k_20ep,154715,34.70,0.8833
+ParT_1.24M_20ep,154715,27.36,0.9108
+ParT+TOPlikelihood_1.24M_20ep,154715,27.84,0.9069
+ParT_1.24M_40ep,154715,25.58,0.9168
+TOP_likelihood,154715,33.91,0.8684

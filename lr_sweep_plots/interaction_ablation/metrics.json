@@ -1,0 +1,120 @@
+{
+  "test_file": "/pscratch/sd/x/xziyao/belle2_top_part_5_70_exact/omnibelle_preprocessed/test/test.h5",
+  "test_events": 154715,
+  "pions": 76990,
+  "kaons": 77725,
+  "score_definition": "P(pion) for models; logL_pi - logL_K for TOP",
+  "working_point": "linear interpolation at 90% efficiency, first point for tied efficiency",
+  "TOP": {
+    "kaon_misid_at_90pct_pion_efficiency": 0.3391315535541975,
+    "kaon_rejection_at_90pct_pion_efficiency": 0.6608684464458026,
+    "pion_misid_at_90pct_kaon_efficiency": 0.3865242239251851,
+    "pion_rejection_at_90pct_kaon_efficiency": 2.587159971100694,
+    "auc_pion_positive": 0.8684002371137497,
+    "empirical_pion_efficiency": 0.9,
+    "empirical_kaon_misid": 0.3391315535541975,
+    "unique_pion_scores": 144590
+  },
+  "models": {
+    "belle2_exact_a_lite_scratch_int_off_fresh100": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.232885172081055,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.767114827918945,
+      "pion_misid_at_90pct_kaon_efficiency": 0.23058838810235094,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.336731819974089,
+      "auc_pion_positive": 0.9229933436777806,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.232885172081055,
+      "unique_pion_scores": 153264
+    },
+    "belle2_exact_a_lite_scratch_int_on_fresh100": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.22182052106786748,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7781794789321326,
+      "pion_misid_at_90pct_kaon_efficiency": 0.21576828159501235,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.634601492896701,
+      "auc_pion_positive": 0.9271392279581994,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.22182052106786748,
+      "unique_pion_scores": 152895
+    },
+    "belle2_exact_a_small_scratch_int_off_k5": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.23153425538758443,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7684657446124156,
+      "pion_misid_at_90pct_kaon_efficiency": 0.22883491362514613,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.3699625383130885,
+      "auc_pion_positive": 0.9236066238776253,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.23153425538758443,
+      "unique_pion_scores": 153083
+    },
+    "belle2_exact_a_small_scratch_k1": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.2090061112898038,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7909938887101962,
+      "pion_misid_at_90pct_kaon_efficiency": 0.20653981036498248,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.841681602364557,
+      "auc_pion_positive": 0.9306812273515029,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.2090061112898038,
+      "unique_pion_scores": 152815
+    },
+    "belle2_exact_a_small_scratch_k12": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.22135734963010614,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7786426503698939,
+      "pion_misid_at_90pct_kaon_efficiency": 0.21627484088842708,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.623746321542249,
+      "auc_pion_positive": 0.9272041147231822,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.22135734963010614,
+      "unique_pion_scores": 153014
+    },
+    "belle2_exact_a_small_scratch_k16": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.21847539401736893,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7815246059826311,
+      "pion_misid_at_90pct_kaon_efficiency": 0.2127678919340174,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.699957267566083,
+      "auc_pion_positive": 0.9283260175355386,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.21847539401736893,
+      "unique_pion_scores": 152973
+    },
+    "belle2_exact_a_small_scratch_k24": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.21989064007719525,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7801093599228047,
+      "pion_misid_at_90pct_kaon_efficiency": 0.21666450188336148,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.615430729572568,
+      "auc_pion_positive": 0.9273863737969003,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.21989064007719525,
+      "unique_pion_scores": 152925
+    },
+    "belle2_exact_a_small_scratch_k3": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.22239948536506915,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7776005146349309,
+      "pion_misid_at_90pct_kaon_efficiency": 0.21735939732432785,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.600675251725477,
+      "auc_pion_positive": 0.9267922082506779,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.22239948536506915,
+      "unique_pion_scores": 152925
+    },
+    "belle2_exact_a_small_scratch_k8": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.21983917658411065,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7801608234158893,
+      "pion_misid_at_90pct_kaon_efficiency": 0.21530068840109104,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.644666988416989,
+      "auc_pion_positive": 0.9274391095057688,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.21983917658411065,
+      "unique_pion_scores": 153012
+    },
+    "belle2_exact_a_small_scratch_local_int_off_k5": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.21864265036989386,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7813573496301062,
+      "pion_misid_at_90pct_kaon_efficiency": 0.21473567995843618,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.656887947981248,
+      "auc_pion_positive": 0.9279568287201585,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.21864265036989386,
+      "unique_pion_scores": 152924
+    }
+  }
+}

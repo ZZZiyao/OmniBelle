@@ -1,0 +1,155 @@
+{
+  "belle2_exact_a_lite_finetune_lr1e-4_factor1": {
+    "argmax_accuracy": 0.5023947257861229,
+    "pion_called_kaon_at_0p5": 0.9999350565008442,
+    "kaon_called_pion_at_0p5": 2.573174654229656e-05,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 2,
+    "kaon_misid_at_90pct_pion_efficiency": 0.8999960785700674,
+    "auc_pion_positive": 0.5000196058763068
+  },
+  "belle2_exact_a_lite_finetune_lr1e-5_factor1": {
+    "argmax_accuracy": 0.8289887858320137,
+    "pion_called_kaon_at_0p5": 0.17982854916222887,
+    "kaon_called_pion_at_0p5": 0.16227725956899325,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153558,
+    "kaon_misid_at_90pct_pion_efficiency": 0.2671727243486652,
+    "auc_pion_positive": 0.911541870383638
+  },
+  "belle2_exact_a_lite_finetune_lr1e-5_factor10": {
+    "argmax_accuracy": 0.8398280709692014,
+    "pion_called_kaon_at_0p5": 0.16470970255877387,
+    "kaon_called_pion_at_0p5": 0.15567706658089417,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153325,
+    "kaon_misid_at_90pct_pion_efficiency": 0.24105500160823415,
+    "auc_pion_positive": 0.9204962972596601
+  },
+  "belle2_exact_a_lite_finetune_lr1e-5_factor5": {
+    "argmax_accuracy": 0.8384836635103254,
+    "pion_called_kaon_at_0p5": 0.16650214313547215,
+    "kaon_called_pion_at_0p5": 0.15657767770987455,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153337,
+    "kaon_misid_at_90pct_pion_efficiency": 0.24654872949501447,
+    "auc_pion_positive": 0.9190881914336329
+  },
+  "belle2_exact_a_lite_finetune_lr1e-6_factor1": {
+    "argmax_accuracy": 0.6560773034288854,
+    "pion_called_kaon_at_0p5": 0.34766852838030915,
+    "kaon_called_pion_at_0p5": 0.3402122869089739,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153778,
+    "kaon_misid_at_90pct_pion_efficiency": 0.6858025088452879,
+    "auc_pion_positive": 0.7172092707649266
+  },
+  "belle2_exact_a_lite_finetune_lr1e-6_factor10": {
+    "argmax_accuracy": 0.7264583266005236,
+    "pion_called_kaon_at_0p5": 0.27151578127029485,
+    "kaon_called_pion_at_0p5": 0.2755484078481827,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153972,
+    "kaon_misid_at_90pct_pion_efficiency": 0.5297008684464458,
+    "auc_pion_positive": 0.8040396320366929
+  },
+  "belle2_exact_a_lite_finetune_lr1e-6_factor5": {
+    "argmax_accuracy": 0.6802895646834503,
+    "pion_called_kaon_at_0p5": 0.3227691908040005,
+    "kaon_called_pion_at_0p5": 0.31668060469604375,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153840,
+    "kaon_misid_at_90pct_pion_efficiency": 0.636963653908009,
+    "auc_pion_positive": 0.7484572434269094
+  },
+  "belle2_exact_a_lite_finetune_lr3e-5_factor10": {
+    "argmax_accuracy": 0.8463949843260188,
+    "pion_called_kaon_at_0p5": 0.15515001948304974,
+    "kaon_called_pion_at_0p5": 0.15207462206497266,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 152918,
+    "kaon_misid_at_90pct_pion_efficiency": 0.22543583145706014,
+    "auc_pion_positive": 0.9257385892350207
+  },
+  "belle2_exact_a_lite_finetune_lr3e-5_factor3p333333": {
+    "argmax_accuracy": 0.8462851048702453,
+    "pion_called_kaon_at_0p5": 0.15964410962462658,
+    "kaon_called_pion_at_0p5": 0.14784174975876488,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 152939,
+    "kaon_misid_at_90pct_pion_efficiency": 0.22578321003538115,
+    "auc_pion_positive": 0.9254060022331874
+  },
+  "belle2_exact_a_lite_finetune_lr3e-6_factor1": {
+    "argmax_accuracy": 0.7717028083896196,
+    "pion_called_kaon_at_0p5": 0.23474477204831795,
+    "kaon_called_pion_at_0p5": 0.2219105821807655,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153992,
+    "kaon_misid_at_90pct_pion_efficiency": 0.4206754583467353,
+    "auc_pion_positive": 0.8546482816752256
+  },
+  "belle2_exact_a_lite_finetune_lr3e-6_factor10": {
+    "argmax_accuracy": 0.8163978928998481,
+    "pion_called_kaon_at_0p5": 0.18789453175737109,
+    "kaon_called_pion_at_0p5": 0.17935027339980703,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153792,
+    "kaon_misid_at_90pct_pion_efficiency": 0.3027082663235767,
+    "auc_pion_positive": 0.89875432695202
+  },
+  "belle2_exact_a_lite_finetune_lr3e-6_factor5": {
+    "argmax_accuracy": 0.8036454125327215,
+    "pion_called_kaon_at_0p5": 0.20680607871152099,
+    "kaon_called_pion_at_0p5": 0.18600192988099068,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153936,
+    "kaon_misid_at_90pct_pion_efficiency": 0.33570279832743644,
+    "auc_pion_positive": 0.8873435396634327
+  },
+  "belle2_exact_a_lite_finetune_lr4e-5_factor7p5": {
+    "argmax_accuracy": 0.8453349707526743,
+    "pion_called_kaon_at_0p5": 0.15759189505130536,
+    "kaon_called_pion_at_0p5": 0.1517658411064651,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 152914,
+    "kaon_misid_at_90pct_pion_efficiency": 0.22688967513669991,
+    "auc_pion_positive": 0.9247325603309231
+  },
+  "belle2_exact_a_lite_finetune_lr5e-5_factor6": {
+    "argmax_accuracy": 0.8472934104644023,
+    "pion_called_kaon_at_0p5": 0.15318872580854656,
+    "kaon_called_pion_at_0p5": 0.15222901254422644,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 152995,
+    "kaon_misid_at_90pct_pion_efficiency": 0.22471534255387585,
+    "auc_pion_positive": 0.9262905361174634
+  },
+  "belle2_exact_a_lite_scratch_lr1e-4": {
+    "argmax_accuracy": 0.8475260963707462,
+    "pion_called_kaon_at_0p5": 0.15394207039875307,
+    "kaon_called_pion_at_0p5": 0.1510196204567385,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153067,
+    "kaon_misid_at_90pct_pion_efficiency": 0.22179478932132518,
+    "auc_pion_positive": 0.9265637217717723
+  },
+  "belle2_exact_a_lite_scratch_lr1e-5": {
+    "argmax_accuracy": 0.7186568852406037,
+    "pion_called_kaon_at_0p5": 0.29150539031042993,
+    "kaon_called_pion_at_0p5": 0.27127693792216145,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153960,
+    "kaon_misid_at_90pct_pion_efficiency": 0.5567449340623994,
+    "auc_pion_positive": 0.7939154182885656
+  },
+  "belle2_exact_a_lite_scratch_lr3e-5": {
+    "argmax_accuracy": 0.8187118249684905,
+    "pion_called_kaon_at_0p5": 0.18731004026496947,
+    "kaon_called_pion_at_0p5": 0.1753232550659376,
+    "exact_probability_ties": 0,
+    "unique_pion_probabilities": 153697,
+    "kaon_misid_at_90pct_pion_efficiency": 0.2989514313284014,
+    "auc_pion_positive": 0.9005386546255418
+  }
+}

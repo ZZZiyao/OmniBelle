@@ -1,0 +1,40 @@
+{
+  "test_file": "/pscratch/sd/x/xziyao/belle2_top_part_5_70_exact/omnibelle_preprocessed/test/test.h5",
+  "test_events": 154715,
+  "pions": 76990,
+  "kaons": 77725,
+  "score_definition": "P(pion) for models; logL_pi - logL_K for TOP",
+  "working_point": "linear interpolation at 90% efficiency, first point for tied efficiency",
+  "TOP": {
+    "kaon_misid_at_90pct_pion_efficiency": 0.3391315535541975,
+    "kaon_rejection_at_90pct_pion_efficiency": 0.6608684464458026,
+    "pion_misid_at_90pct_kaon_efficiency": 0.3865242239251851,
+    "pion_rejection_at_90pct_kaon_efficiency": 2.587159971100694,
+    "auc_pion_positive": 0.8684002371137497,
+    "empirical_pion_efficiency": 0.9,
+    "empirical_kaon_misid": 0.3391315535541975,
+    "unique_pion_scores": 144590
+  },
+  "models": {
+    "belle2_exact_a_lite_finetune_lr6e-5_factor5_epoch100": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.23571566420070764,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7642843357992923,
+      "pion_misid_at_90pct_kaon_efficiency": 0.23173139368749188,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.3153410683257665,
+      "auc_pion_positive": 0.9224203217629741,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.23571566420070764,
+      "unique_pion_scores": 152742
+    },
+    "belle2_exact_a_small_scratch_lr1e-4_epoch100": {
+      "kaon_misid_at_90pct_pion_efficiency": 0.21740752653586362,
+      "kaon_rejection_at_90pct_pion_efficiency": 0.7825924734641364,
+      "pion_misid_at_90pct_kaon_efficiency": 0.21371606702169113,
+      "pion_rejection_at_90pct_kaon_efficiency": 4.679105384708885,
+      "auc_pion_positive": 0.928070714843477,
+      "empirical_pion_efficiency": 0.9,
+      "empirical_kaon_misid": 0.21740752653586362,
+      "unique_pion_scores": 152953
+    }
+  }
+}

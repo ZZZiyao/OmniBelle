@@ -1,0 +1,5 @@
+model,kmisid
+TOP likelihood,33.91315535541975
+OmniLearned,20.816982952717915
+"OmniLearned + TOP (logistic, 2-fold by file)",20.472177549051143
+Spearman correlation of the two scores (all test),0.8053198250227893

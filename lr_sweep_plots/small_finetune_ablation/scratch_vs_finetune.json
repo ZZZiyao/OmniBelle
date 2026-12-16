@@ -1,0 +1,105 @@
+{
+  "test_events": 154715,
+  "top_likelihood_kaon_misid": 0.3391315535541975,
+  "rows": [
+    {
+      "setting": "K=1",
+      "K": 1,
+      "scratch_config": "belle2_exact_a_small_scratch_k1",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_k1",
+      "scratch_kaon_misid": 0.2090061112898038,
+      "finetune_kaon_misid": 0.34645384367963983,
+      "finetune_minus_scratch": 0.13744773238983604,
+      "scratch_auc": 0.9306812273515029,
+      "finetune_auc": 0.8825919238361692
+    },
+    {
+      "setting": "K=3",
+      "K": 3,
+      "scratch_config": "belle2_exact_a_small_scratch_k3",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_k3",
+      "scratch_kaon_misid": 0.22239948536506915,
+      "finetune_kaon_misid": 0.8635316822129302,
+      "finetune_minus_scratch": 0.641132196847861,
+      "scratch_auc": 0.9267922082506779,
+      "finetune_auc": 0.5409877986852628
+    },
+    {
+      "setting": "K=5",
+      "K": 5,
+      "scratch_config": "belle2_exact_a_small_scratch_lr1e-4_epoch100",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_k5",
+      "scratch_kaon_misid": 0.21740752653586362,
+      "finetune_kaon_misid": 0.8541009971051785,
+      "finetune_minus_scratch": 0.6366934705693149,
+      "scratch_auc": 0.928070714843477,
+      "finetune_auc": 0.5719773195325857
+    },
+    {
+      "setting": "K=8",
+      "K": 8,
+      "scratch_config": "belle2_exact_a_small_scratch_k8",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_k8",
+      "scratch_kaon_misid": 0.21983917658411065,
+      "finetune_kaon_misid": 0.40304921196526217,
+      "finetune_minus_scratch": 0.18321003538115152,
+      "scratch_auc": 0.9274391095057688,
+      "finetune_auc": 0.8611901237753325
+    },
+    {
+      "setting": "K=12",
+      "K": 12,
+      "scratch_config": "belle2_exact_a_small_scratch_k12",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_k12",
+      "scratch_kaon_misid": 0.22135734963010614,
+      "finetune_kaon_misid": 0.886767449340624,
+      "finetune_minus_scratch": 0.6654100997105179,
+      "scratch_auc": 0.9272041147231822,
+      "finetune_auc": 0.5445063062038566
+    },
+    {
+      "setting": "K=16",
+      "K": 16,
+      "scratch_config": "belle2_exact_a_small_scratch_k16",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_k16",
+      "scratch_kaon_misid": 0.21847539401736893,
+      "finetune_kaon_misid": 0.8175539704463323,
+      "finetune_minus_scratch": 0.5990785764289633,
+      "scratch_auc": 0.9283260175355386,
+      "finetune_auc": 0.5984137287340329
+    },
+    {
+      "setting": "K=24",
+      "K": 24,
+      "scratch_config": "belle2_exact_a_small_scratch_k24",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_k24",
+      "scratch_kaon_misid": 0.21989064007719525,
+      "finetune_kaon_misid": 0.858700546799614,
+      "finetune_minus_scratch": 0.6388099067224188,
+      "scratch_auc": 0.9273863737969003,
+      "finetune_auc": 0.5750879929058053
+    },
+    {
+      "setting": "interaction off",
+      "K": null,
+      "scratch_config": "belle2_exact_a_small_scratch_int_off_k5",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_int_off_k5",
+      "scratch_kaon_misid": 0.23153425538758443,
+      "finetune_kaon_misid": 0.8963180197206648,
+      "finetune_minus_scratch": 0.6647837643330804,
+      "scratch_auc": 0.9236066238776253,
+      "finetune_auc": 0.506602433110598
+    },
+    {
+      "setting": "local interaction off",
+      "K": null,
+      "scratch_config": "belle2_exact_a_small_scratch_local_int_off_k5",
+      "finetune_config": "belle2_exact_a_small_finetune_lr5e-5_factor6_local_int_off_k5",
+      "scratch_kaon_misid": 0.21864265036989386,
+      "finetune_kaon_misid": 0.9,
+      "finetune_minus_scratch": 0.6813573496301062,
+      "scratch_auc": 0.9279568287201585,
+      "finetune_auc": 0.5
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "test_file": "/pscratch/sd/x/xziyao/belle2_top_part_5_70_exact/omnibelle_preprocessed/test/test.h5",
+  "events": 154715,
+  "best_model": "belle2_exact_a_small_scratch_k1",
+  "thresholds": {
+    "omnilearned_logit_pion": -0.5266684293746948,
+    "top_dll": -0.8726547360420227,
+    "definition": "each method at 90% pion efficiency on all test pions"
+  },
+  "bootstrap": "1000 resamples of test source files (300 for feature bins), seed 42",
+  "end_before_top": "MC end vertex radius 0 < rhoDec < 119.0 cm (decay or interaction before the TOP bar)",
+  "isolated_nn_cut_scaled": 0.517616331577301,
+  "low_ph_cut_adc": 116.0,
+  "note": "Descriptive single-seed test-set analysis; thresholds set on test pions."
+}

@@ -1,0 +1,23 @@
+{
+  "OmniLearned": {
+    "ece_percent": 0.4934394552071399,
+    "nll": 0.33562701375245546,
+    "temperature_cross_fit": [
+      1.0453695599289594,
+      1.036970115707703
+    ],
+    "ece_after_temperature_percent": 0.4011646920404239,
+    "nll_after_temperature": 0.3354247526253669
+  },
+  "TOP likelihood": {
+    "ece_percent": 8.833421114221174,
+    "nll": 0.6172597735703367,
+    "temperature_cross_fit": [
+      2.478312215360577,
+      2.458399214242394
+    ],
+    "ece_after_temperature_percent": 5.6258955836903155,
+    "nll_after_temperature": 0.481253566458593
+  },
+  "note": "TOP P(pion) = sigmoid(log L_pi - log L_K) with equal priors; test set has 76990 pions / 77725 kaons. Temperature T > 1 means over-confident (scores should be shrunk), T < 1 under-confident. Fitted on half of the test files, evaluated on the other half."
+}
