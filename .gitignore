@@ -13,10 +13,5 @@ reports/supervisor_1215/
 *.pt
 *.pth
 *.log
-lr_sweep_plots/**/*.png
-lr_sweep_plots/**/*.pdf
-lr_sweep_plots/*.png
-lr_sweep_plots/*.pdf
-reports/**/*.png
-reports/**/*.pdf
-reports/**/*.svg
+# compiled report documents
+reports/belle2_exact_experiments/*.pdf
